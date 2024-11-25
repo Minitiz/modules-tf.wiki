@@ -10,7 +10,7 @@ while the rest of the wiki page is generated from the release process.
 To use this module in your Terraform, use the below source value.
 ```hcl
 module "lambda" {
-  source = "git::https://github.com/Minitiz/modules-tf.git?ref=lambda/v1.0.0"
+  source = "git::https://github.com/Minitiz/modules-tf.git?ref=lambda/v1.0.1"
   # also any inputs for the module (see below)
 }
 ```
@@ -66,16 +66,24 @@ No modules.
 
 ## Outputs
 
-No outputs.
+| Name | Description |
+|------|-------------|
+| <a name="output_lambda_function_name"></a> [lambda\_function\_name](#output\_lambda\_function\_name) | n/a |
+| <a name="output_lambda_invoke_arn"></a> [lambda\_invoke\_arn](#output\_lambda\_invoke\_arn) | n/a |
 <!-- END_TF_DOCS -->
 <!-- END DOCS -->
 
 
 # Changelog
 <!-- CHANGELOG MARKER -->
+## v1.0.1 (2024-11-25)
+* PR [#6](https://github.com/Minitiz/modules-tf/pull/6) - chore: add outputs to lambda module
+```
+adding output to lambda module
+```
+
 ## v1.0.0 (2024-11-25)
 * PR [#5](https://github.com/Minitiz/modules-tf/pull/5) - feat: create lambda module
 ```
 First version of lambda module
 ```
-
